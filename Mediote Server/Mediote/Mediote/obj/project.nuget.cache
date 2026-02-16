@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+gv8uSS7z5E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\a4po\\source\\repos\\Mediote\\Mediote\\Mediote.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\a4po\\.nuget\\packages\\inthehand.net.bluetooth\\4.2.2\\inthehand.net.bluetooth.4.2.2.nupkg.sha512",
+    "C:\\Users\\a4po\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.17763.57\\microsoft.windows.sdk.net.ref.10.0.17763.57.nupkg.sha512"
+  ],
+  "logs": []
+}
